@@ -1,0 +1,146 @@
+/* Variables de color */
+:root {
+  --color-primary: #E2725B; /* tono terracota */
+  --color-text: #F8F4E3; /* marfil claro para el texto */
+  --color-hover: rgba(248, 244, 227, 0.2);
+  --shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilos generales del header */
+.header {
+  background-color: var(--color-primary);
+  color: var(--color-text);
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: var(--shadow);
+  width: 100%;
+}
+
+/* Contenedor del header */
+.header-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo - opcional */
+.header-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+/* Estilos del menú de navegación */
+.nav {
+  display: flex;
+  align-items: center;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-item {
+  position: relative;
+}
+
+.nav-link {
+  color: var(--color-text);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  display: block;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+  background-color: var(--color-hover);
+  outline: none;
+}
+
+/* Botón hamburguesa */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--color-text);
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 10px;
+  z-index: 1001;
+}
+
+.menu-toggle:focus {
+  outline: 2px solid var(--color-text);
+}
+
+/* Estilos para tablet (768px - 1024px) */
+@media (max-width: 1024px) {
+  .nav-list {
+    gap: 10px;
+  }
+  
+  .nav-link {
+    padding: 8px 10px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Estilos para móvil (hasta 767px) */
+@media (max-width: 767px) {
+  .header-container {
+    flex-wrap: wrap;
+    padding: 10px 15px;
+  }
+  
+  .menu-toggle {
+    display: block;
+    order: 1;
+  }
+  
+  .nav {
+    order: 3;
+    width: 100%;
+    display: none;
+  }
+  
+  .nav.active {
+    display: block;
+    margin-top: 15px;
+  }
+  
+  .nav-list {
+    flex-direction: column;
+    gap: 5px;
+    width: 100%;
+  }
+  
+  .nav-item {
+    width: 100%;
+  }
+  
+  .nav-link {
+    padding: 10px 15px;
+    width: 100%;
+  }
+}

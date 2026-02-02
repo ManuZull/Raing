@@ -1,0 +1,227 @@
+/* Variables de colores elegantes */
+:root {
+    --azul-primario: #274C77;
+    /* Azul oscuro elegante */
+    --azul-secundario: #6096BA;
+    /* Azul intermedio */
+    --azul-terciario: #A3CEF1;
+    /* Azul claro */
+    --gris-claro: #E7ECEF;
+    /* Fondo gris suave */
+    --blanco: #ffffff;
+    --negro: #2C3E50;
+    --sombra: rgba(0, 0, 0, 0.15);
+}
+
+/* Importar fuente elegante */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* Estilo general */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--gris-claro);
+    display: flex;
+    height: 100vh;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Contenedor principal */
+.container {
+    display: flex;
+    width: 100%;
+    margin: 2px;
+    box-sizing: border-box;
+    height: 100%;
+    min-height: 100vh;
+    overflow: visible;
+
+}
+
+/* Contenido principal */
+.content-container {
+    width: 80%;
+    margin: 8px;
+    padding: 0px;
+    background-color: var(--blanco);
+    border-radius: 8px;
+    overflow-x: auto;
+    /* Para que la tabla nunca se desborde */
+    box-shadow: 4px 0 10px var(--sombra);
+    height: 97%;
+}
+
+/* Menú lateral */
+.menu-container {
+    width: 16%;
+    margin: 8px;
+    height: 97%;
+    background-color: var(--negro);
+    padding: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    box-shadow: 4px 0 10px var(--sombra);
+    border-radius: 8px;
+}
+
+.menu-item {
+    width: 90%;
+    text-align: left;
+    padding: 12px;
+    margin: 10px 0;
+    color: var(--blanco);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 500;
+    border-radius: 8px 0 0 8px;
+    transition: all 0.3s ease;
+    transform-origin: left center;
+}
+
+.menu-item-active {
+    width: 90%;
+    text-align: left;
+    padding: 12px;
+    margin: 10px 0;
+    color: var(--azul-secundario);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+
+}
+
+.menu-item:hover {
+    color: white;
+    transform: scale(1.20);
+}
+
+
+
+/* Títulos */
+h1,
+h2 {
+    color: var(--azul-primario);
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Tabla */
+table {
+    width: 97%;
+    border-collapse: collapse;
+    background-color: var(--blanco);
+    box-shadow: 0 4px 10px var(--sombra);
+    border-radius: 10px;
+    overflow: hidden;
+    font-size: 12px;
+    font-family: 'Poppins', sans-serif;
+    table-layout: auto;
+    margin-top: 20px;
+    margin-left: 8px;
+    margin-right: 8px;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid var(--gris-claro);
+    word-wrap: break-word;
+    font-size: 12px;
+    max-width: 150px;
+}
+
+th {
+        background-color: var(--color-primary);
+    color: var(--blanco);
+    font-weight: bold;
+}
+
+tr:hover {
+    background-color: var(--azul-terciario);
+}
+
+/* Formularios */
+form {
+    width: 80%;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid var(--azul-primario);
+    border-radius: 10px;
+    background-color: var(--azul-terciario);
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0px 4px 10px var(--sombra);
+}
+
+/* Inputs y botones dentro del formulario */
+input,
+button {
+    width: 95%;
+    margin: 10px 0;
+    padding: 12px;
+    border: 1px solid var(--azul-secundario);
+    border-radius: 8px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: var(--azul-primario);
+    outline: none;
+    box-shadow: 0 0 10px var(--sombra);
+}
+
+/* Botón de Cerrar Sesión */
+.logout-btn {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    padding: 12px 20px;
+    background-color: var(--azul-secundario);
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 12px;
+    transition: 0.3s ease;
+    box-shadow: 0px 4px 8px var(--sombra);
+}
+
+.logout-btn:hover {
+        background-color: var(--color-primary);
+    transform: scale(1.1);
+}
+
+/* Botón "Agregar Cliente" */
+.btn_agregar_item {
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    color: white;
+        background-color: var(--color-primary);
+    border-radius: 50%;
+    border: none;
+    text-align: center;
+    display: flex;
+    transition: all 0.3s ease;
+    box-shadow: 0px 4px 10px var(--sombra);
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Hover del botón */
+.btn_agregar_item:hover {
+    background-color: var(--azul-secundario);
+    transform: scale(1.1);
+    box-shadow: 0px 6px 15px var(--sombra);
+}
